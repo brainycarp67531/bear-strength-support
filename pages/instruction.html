@@ -3,351 +3,542 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BearStrength — How to Use</title>
+  <title>How to use Bear Strength: guide</title>
+  <meta name="description" content="Step-by-step guide to Bear Strength: exercises, workouts, logging sets, timed sets, bodyweight exercises, 1RM and progress, dark mode, iCloud sync and CSV export.">
+  <meta name="theme-color" content="#F2F3F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B0F19" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="../images/AppIcon.png">
+  <link rel="apple-touch-icon" href="../images/AppIcon.png">
+  <link rel="canonical" href="https://brainycarp67531.github.io/bear-strength-support/pages/instruction.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Bear Strength">
+  <meta property="og:title" content="How to use Bear Strength">
+  <meta property="og:description" content="Exercises, workouts, logging sets, progress and settings, step by step.">
+  <meta property="og:url" content="https://brainycarp67531.github.io/bear-strength-support/pages/instruction.html">
+  <meta property="og:image" content="https://brainycarp67531.github.io/bear-strength-support/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="../fonts/Manrope-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="../fonts/Manrope-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body class="lang-en">
+<script src="../js/site.js" data-root="../" data-page="guide"></script>
 
-<header>
-  <img src="../images/AppIcon.png" alt="BearStrength" class="bear">
-  <h1>Bear<span>Strength</span></h1>
-  <p data-lang="en">Your simple, no-nonsense strength training tracker</p>
-  <p data-lang="sv">Din enkla och raka styrketräningstrackerss</p>
-</header>
+<main id="main" class="container">
 
-<nav>
-  <a href="../index.html"><span data-lang="en">← Support Home</span><span data-lang="sv">← Support Hem</span></a>
-  <a href="#exercises"><span data-lang="en">Exercises</span><span data-lang="sv">Övningar</span></a>
-  <a href="#templates"><span data-lang="en">Workouts</span><span data-lang="sv">Träning</span></a>
-  <a href="#workout"><span data-lang="en">Start</span><span data-lang="sv">Start</span></a>
-  <a href="#history"><span data-lang="en">History</span><span data-lang="sv">Historik</span></a>
-  <a href="#stats">Stats</a>
-  <a href="#tips">Tips</a>
-  <div class="lang-toggle">
-    <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
-    <button class="lang-btn" id="btn-sv" onclick="setLang('sv')">SV</button>
+  <div class="page-title">
+    <span class="label"><span data-lang="en">Guide</span><span data-lang="sv">Guide</span></span>
+    <h1><span data-lang="en">How to use Bear Strength</span><span data-lang="sv">Så använder du Bear Strength</span></h1>
+    <p data-lang="en">Bear Strength is built around three steps: <strong>build your exercise library</strong>, <strong>create workouts</strong> and <strong>log your sessions</strong>. History, 1RM charts and stats are created for you automatically.</p>
+    <p data-lang="sv">Bear Strength bygger på tre steg: <strong>bygg ditt övningsbibliotek</strong>, <strong>skapa pass</strong> och <strong>logga dina träningar</strong>. Historik, 1RM-diagram och statistik skapas automatiskt.</p>
+    <nav class="toc" aria-label="On this page">
+      <a class="chip" href="#overview"><span data-lang="en">Overview</span><span data-lang="sv">Översikt</span></a>
+      <a class="chip" href="#home"><span data-lang="en">Home</span><span data-lang="sv">Hem</span></a>
+      <a class="chip" href="#exercises"><span data-lang="en">Exercises</span><span data-lang="sv">Övningar</span></a>
+      <a class="chip" href="#workouts"><span data-lang="en">Workouts</span><span data-lang="sv">Pass</span></a>
+      <a class="chip" href="#start"><span data-lang="en">Start a workout</span><span data-lang="sv">Starta ett pass</span></a>
+      <a class="chip" href="#logging"><span data-lang="en">Logging sets</span><span data-lang="sv">Logga set</span></a>
+      <a class="chip" href="#progress"><span data-lang="en">Progress</span><span data-lang="sv">Framsteg</span></a>
+      <a class="chip" href="#settings"><span data-lang="en">Appearance and language</span><span data-lang="sv">Utseende och språk</span></a>
+      <a class="chip" href="#icloud">iCloud</a>
+      <a class="chip" href="#export"><span data-lang="en">Export and import</span><span data-lang="sv">Export och import</span></a>
+      <a class="chip" href="#tips"><span data-lang="en">Tips</span><span data-lang="sv">Tips</span></a>
+    </nav>
   </div>
-</nav>
-
-<main>
 
   <!-- OVERVIEW -->
-  <section class="section" id="overview">
-    <div class="section-header">
-      <span class="icon">📱</span>
-      <h2 data-lang="en">App Overview</h2>
-      <h2 data-lang="sv">Appöversikt</h2>
-    </div>
-    <div class="card">
-      <div class="tab-row">
-        <div class="tab-chip">🏠 <span data-lang="en">Home</span><span data-lang="sv">Hem</span></div>
-        <div class="tab-chip">▶️ <span data-lang="en">Start</span><span data-lang="sv">Start</span></div>
-        <div class="tab-chip">📋 <span data-lang="en">Workouts</span><span data-lang="sv">Träning</span></div>
-        <div class="tab-chip">💪 <span data-lang="en">Exercises</span><span data-lang="sv">Övningar</span></div>
-        <div class="tab-chip">📅 <span data-lang="en">History</span><span data-lang="sv">Historik</span></div>
-        <div class="tab-chip">📊 Stats</div>
-        <div class="tab-chip">ℹ️ <span data-lang="en">About</span><span data-lang="sv">Om</span></div>
+  <section class="section guide-section no-shot" id="overview">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Overview</span><span data-lang="sv">Översikt</span></span>
+        <h2><span data-lang="en">Four tabs and a profile button</span><span data-lang="sv">Fyra flikar och en profilknapp</span></h2>
       </div>
-      <p data-lang="en">BearStrength is built around a simple three-step workflow: <strong>build your exercise library</strong>, <strong>create workouts</strong>, and <strong>log your sessions</strong>. Everything else — history, progress data, and stats — is generated automatically.</p>
-      <p data-lang="sv">BearStrength bygger på ett enkelt trestegsflöde: <strong>bygg ditt övningsbibliotek</strong>, <strong>skapa träningspass</strong> och <strong>logga dina pass</strong>. Allt annat — historik, progressionsdata och statistik — genereras automatiskt.</p>      
-    </div>
-  </section>
-
-  <!-- STEP 1: EXERCISES -->
-  <section class="section" id="exercises">
-    <div class="section-header">
-      <span class="step-badge"><span data-lang="en">Step 1</span><span data-lang="sv">Steg 1</span></span>
-      <h2 data-lang="en">Build Your Exercise Library</h2>
-      <h2 data-lang="sv">Bygg ditt övningsbibliotek</h2>
-    </div>
-
-    <div class="card">
-      <h3><span>✨</span> <span data-lang="en">Create an Exercise (Wand / + Button)</span><span data-lang="sv">Skapa en övning (Trollstav / + Knapp)</span></h3>
-      <p data-lang="en">Tap the <strong>wand icon</strong> or <strong>+ button</strong> in the Exercises tab to add a custom exercise. Enter the exercise name and select a muscle group — that's it.</p>
-      <p data-lang="sv">Tryck på <strong>trollstavsikonen</strong> eller <strong>+ knappen</strong> i fliken Övningar för att lägga till en egen övning. Ange övningens namn och välj en muskelgrupp — det är allt.</p>
-    </div>
-
-    <div class="card">
-      <h3><span>📦</span> <span data-lang="en">Import Default Exercises</span><span data-lang="sv">Importera standardövningar</span></h3>
-      <p data-lang="en">Don't want to build from scratch? Tap the wand icon and choose to import a pre-built library of common exercises, available in both:</p>
-      <p data-lang="sv">Vill du inte börja från noll? Tryck på trollstavsikonen och välj att importera ett färdigt bibliotek med vanliga övningar, tillgängligt på båda:</p>
-      <ul>
-        <li data-lang="en">English</li>
-        <li data-lang="en">Swedish</li>
-        <li data-lang="sv">Engelska</li>
-        <li data-lang="sv">Svenska</li>
-      </ul>
-      <div class="tip" data-lang="en"><strong>Tip:</strong> Duplicate detection is built in — importing won't add exercises you already have.</div>
-      <div class="tip" data-lang="sv"><strong>Tips:</strong> Dubblettdetektering är inbyggd — import lägger inte till övningar du redan har.</div>
-    </div>
-
-    <div class="card">
-      <h3><span>🗂️</span> <span data-lang="en">Managing Exercises</span><span data-lang="sv">Hantera övningar</span></h3>
-      <ul>
-        <li data-lang="en">Exercises are listed alphabetically with their muscle group</li>
-        <li data-lang="en">Swipe left on any exercise to delete it</li>
-        <li data-lang="en">Exercises in active workouts are protected from accidental deletion</li>
-        <li data-lang="sv">Övningar listas alfabetiskt med sin muskelgrupp</li>
-        <li data-lang="sv">Svep åt vänster på en övning för att ta bort den</li>
-        <li data-lang="sv">Övningar som ingår i aktiva träningspass är skyddade mot oavsiktlig borttagning</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- STEP 2: WORKOUTS -->
-  <section class="section" id="templates">
-    <div class="section-header">
-      <span class="step-badge"><span data-lang="en">Step 2</span><span data-lang="sv">Steg 2</span></span>
-      <h2 data-lang="en">Create a Workout</h2>
-      <h2 data-lang="sv">Skapa ett träningspass</h2>
-    </div>
-
-    <div class="card">
-      <h3><span>📋</span> <span data-lang="en">What is a Workout?</span><span data-lang="sv">Vad är ett träningspass?</span></h3>
-      <p data-lang="en">A workout is a saved plan — a named list of exercises you want to perform together. For example: "Push Day", "Leg Day", or "Full Body A".</p>
-      <p data-lang="sv">Ett träningspass är en sparad plan — en namngiven lista med övningar du vill utföra tillsammans. Till exempel: "Pushdag", "Bendag" eller "Helkropp A".</p>
-    </div>
-
-    <div class="card">
-      <h3><span>➕</span> <span data-lang="en">Creating a Workout</span><span data-lang="sv">Skapa ett träningspass</span></h3>
-      <ol class="sub-steps" data-lang="en">
-        <li>Go to the <strong>Workouts</strong> tab and tap <strong>+</strong></li>
-        <li>Give the workout a name (e.g., "Push Day")</li>
-        <li>Tap the workout to open it and add exercises</li>
-        <li>Search by name or muscle group to find exercises quickly</li>
-        <li>Tap an exercise to add it — a checkmark shows it's included</li>
-      </ol>
-      <ol class="sub-steps" data-lang="sv">
-        <li>Gå till fliken <strong>Träning</strong> och tryck på <strong>+</strong></li>
-        <li>Ge träningspasset ett namn (t.ex. "Pushdag")</li>
-        <li>Tryck på träningspasset för att öppna det och lägga till övningar</li>
-        <li>Sök på namn eller muskelgrupp för att hitta övningar snabbt</li>
-        <li>Tryck på en övning för att lägga till den — en bockmarkering visar att den är inkluderad</li>
-      </ol>
-    </div>
-
-    <div class="card">
-      <h3><span>↕️</span> <span data-lang="en">Reordering &amp; Editing</span><span data-lang="sv">Ändra ordning &amp; redigera</span></h3>
-      <ul>
-        <li data-lang="en">Drag and drop exercises within a workout to set your preferred order</li>
-        <li data-lang="en">Swipe left on an exercise to remove it from the workout</li>
-        <li data-lang="en">When browsing exercises to add, you can see which other workouts already include them</li>
-        <li data-lang="sv">Dra och släpp övningar i ett träningspass för att ange din föredragna ordning</li>
-        <li data-lang="sv">Svep åt vänster på en övning för att ta bort den från träningspasset</li>
-        <li data-lang="sv">När du bläddrar bland övningar att lägga till kan du se vilka andra träningspass som redan innehåller dem</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- STEP 3: WORKOUT -->
-  <section class="section" id="workout">
-    <div class="section-header">
-      <span class="step-badge"><span data-lang="en">Step 3</span><span data-lang="sv">Steg 3</span></span>
-      <h2 data-lang="en">Log a Workout</h2>
-      <h2 data-lang="sv">Logga ett träningspass</h2>
-    </div>
-
-    <div class="card">
-      <h3><span>▶️</span> <span data-lang="en">Starting a Workout</span><span data-lang="sv">Starta ett träningspass</span></h3>
-      <ol class="sub-steps" data-lang="en">
-        <li>Go to the <strong>Start</strong> tab</li>
-        <li>Pick a workout from the dropdown — you'll see a preview of the exercises</li>
-        <li>Tap <strong>Start</strong> to begin</li>
-      </ol>
-      <ol class="sub-steps" data-lang="sv">
-        <li>Gå till fliken <strong>Start</strong></li>
-        <li>Välj ett träningspass från rullgardinsmenyn — du får en förhandsvisning av övningarna</li>
-        <li>Tryck på <strong>Start</strong> för att börja</li>
-      </ol>
-      <div class="tip" data-lang="en"><strong>Tip:</strong> The app automatically records your start time so workout duration is tracked for you.</div>
-      <div class="tip" data-lang="sv"><strong>Tips:</strong> Appen registrerar automatiskt din starttid så att träningspassets längd spåras åt dig.</div>
-    </div>
-
-    <div class="card">
-      <h3><span>📝</span> <span data-lang="en">Logging Sets</span><span data-lang="sv">Logga set</span></h3>
-      <ol class="sub-steps" data-lang="en">
-        <li>Tap an exercise name to expand it</li>
-        <li>Enter <strong>reps</strong> and <strong>weight (kg)</strong> for your set, then tap <strong>Add Set</strong></li>
-        <li>Repeat for each set — your total set count is shown at the bottom</li>
-        <li>Tap <strong>Edit</strong> next to any logged set to correct a mistake, or swipe to delete it</li>
-      </ol>
-      <ol class="sub-steps" data-lang="sv">
-        <li>Tryck på ett övningsnamn för att expandera det</li>
-        <li>Ange <strong>reps</strong> och <strong>vikt (kg)</strong> för ditt set, tryck sedan på <strong>Lägg till set</strong></li>
-        <li>Upprepa för varje set — ditt totala antal set visas längst ner</li>
-        <li>Tryck på <strong>Redigera</strong> bredvid ett loggat set för att korrigera ett misstag, eller svep för att ta bort det</li>
-      </ol>
-    </div>
-
-    <div class="card">
-      <h3><span>🔁</span> <span data-lang="en">See Your Previous Performance</span><span data-lang="sv">Se din tidigare prestation</span></h3>
-      <p data-lang="en">While in an active workout, each exercise shows the <strong>reps and weight from your last session</strong> for that same exercise — so you always know what to beat.</p>
-      <p data-lang="sv">Under ett aktivt träningspass visar varje övning <strong>reps och vikt från ditt senaste pass</strong> för samma övning — så du alltid vet vad du ska slå.</p>
-    </div>
-
-    <div class="card">
-      <h3><span>💬</span> <span data-lang="en">Exercise Notes / Comments</span><span data-lang="sv">Övningsanteckningar / Kommentarer</span></h3>
-      <p data-lang="en">Below each exercise you can type a note — technique cues, how it felt, an injury reminder, anything. Notes from your previous session are shown automatically so you can refer back to them.</p>
-      <p data-lang="sv">Under varje övning kan du skriva en anteckning — teknikpåminnelser, hur det kändes, en skadepåminnelse, vad som helst. Anteckningar från ditt föregående pass visas automatiskt så att du kan hänvisa till dem.</p>
-      <div class="note" data-lang="en"><strong>Note:</strong> Notes are stored per exercise per workout. They'll appear in History and be shown again next time you do the same workout.</div>
-      <div class="note" data-lang="sv"><strong>Obs:</strong> Anteckningar lagras per övning per träningspass. De visas i Historik och visas igen nästa gång du gör samma träningspass.</div>
-    </div>
-
-    <div class="card">
-      <h3><span>✅</span> <span data-lang="en">Finishing a Workout</span><span data-lang="sv">Avsluta ett träningspass</span></h3>
-      <ol class="sub-steps" data-lang="en">
-        <li>Tap <strong>Finish Workout</strong> when done</li>
-        <li>A summary screen shows duration, all exercises, every set, and your notes</li>
-        <li>Tap <strong>Done</strong> to save and return to the home screen</li>
-        <li>To discard a session, tap <strong>Cancel Workout</strong> — you'll be asked to confirm</li>
-      </ol>
-      <ol class="sub-steps" data-lang="sv">
-        <li>Tryck på <strong>Avsluta träning</strong> när du är klar</li>
-        <li>En sammanfattningsskärm visar varaktighet, alla övningar, varje set och dina anteckningar</li>
-        <li>Tryck på <strong>Klar</strong> för att spara och återgå till startskärmen</li>
-        <li>För att avbryta ett pass, tryck på <strong>Avbryt träning</strong> — du ombeds bekräfta</li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- STEP 4: HISTORY -->
-  <section class="section" id="history">
-    <div class="section-header">
-      <span class="step-badge"><span data-lang="en">Step 4</span><span data-lang="sv">Steg 4</span></span>
-      <h2 data-lang="en">View Your History</h2>
-      <h2 data-lang="sv">Visa din historik</h2>
-    </div>
-
-    <div class="card">
-      <h3><span>📅</span> <span data-lang="en">Workout History</span><span data-lang="sv">Träningshistorik</span></h3>
-      <p data-lang="en">The <strong>History</strong> tab shows all completed workouts, newest first. Each entry shows the date and total sets logged.</p>
-      <p data-lang="sv">Fliken <strong>Historik</strong> visar alla avslutade träningspass, nyast först. Varje post visar datum och totalt antal loggade set.</p>
-      <ul>
-        <li data-lang="en">Tap a workout to see the full breakdown — every exercise, every set, and any notes</li>
-        <li data-lang="en">Swipe left on a session to delete it</li>
-        <li data-lang="en">Use the delete-all option to clear the entire history</li>
-        <li data-lang="sv">Tryck på ett träningspass för att se hela nedbrytningen — varje övning, varje set och eventuella anteckningar</li>
-        <li data-lang="sv">Svep åt vänster på ett pass för att ta bort det</li>
-        <li data-lang="sv">Använd alternativet ta bort allt för att rensa hela historiken</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- STEP 5: STATS -->
-  <section class="section" id="stats">
-    <div class="section-header">
-      <span class="step-badge"><span data-lang="en">Step 5</span><span data-lang="sv">Steg 5</span></span>
-      <h2 data-lang="en">Track Your Stats</h2>
-      <h2 data-lang="sv">Följ din statistik</h2>
-    </div>
-
-    <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 16px;" data-lang="en">The <strong>Stats</strong> tab gives you a quick snapshot of your training consistency and volume.</p>
-    <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 16px;" data-lang="sv">Fliken <strong>Stats</strong> ger dig en snabb överblick av din träningskonsistens och volym.</p>
-
-    <div class="grid-2">
-      <div class="stat-card">
-        <div class="stat-icon">🏆</div>
-        <div class="stat-label"><span data-lang="en">Total Workouts</span><span data-lang="sv">Totala träningspass</span></div>
-        <div class="stat-desc"><span data-lang="en">Lifetime session count</span><span data-lang="sv">Antal pass totalt</span></div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">📆</div>
-        <div class="stat-label"><span data-lang="en">Last 7 Days</span><span data-lang="sv">Senaste 7 dagarna</span></div>
-        <div class="stat-desc"><span data-lang="en">Workouts this week</span><span data-lang="sv">Pass den här veckan</span></div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">🗓️</div>
-        <div class="stat-label"><span data-lang="en">Last 30 Days</span><span data-lang="sv">Senaste 30 dagarna</span></div>
-        <div class="stat-desc"><span data-lang="en">Monthly activity</span><span data-lang="sv">Månadsaktivitet</span></div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">📈</div>
-        <div class="stat-label"><span data-lang="en">Last 365 Days</span><span data-lang="sv">Senaste 365 dagarna</span></div>
-        <div class="stat-desc"><span data-lang="en">Yearly activity</span><span data-lang="sv">Årsaktivitet</span></div>
+      <div class="card">
+        <div class="tabbar" aria-hidden="true">
+          <span><svg class="i"><use href="#i-home"/></svg><span class="t"><span data-lang="en">Home</span><span data-lang="sv">Hem</span></span></span>
+          <span><svg class="i"><use href="#i-grid"/></svg><span class="t"><span data-lang="en">Workouts</span><span data-lang="sv">Pass</span></span></span>
+          <span><svg class="i"><use href="#i-dumbbell"/></svg><span class="t"><span data-lang="en">Exercises</span><span data-lang="sv">Övningar</span></span></span>
+          <span><svg class="i"><use href="#i-chart"/></svg><span class="t"><span data-lang="en">Progress</span><span data-lang="sv">Framsteg</span></span></span>
+        </div>
+        <ul class="list" data-lang="en">
+          <li><strong>Home</strong>: your last workout with a Start button, workout counts and cards from your latest session.</li>
+          <li><strong>Workouts</strong>: your saved workouts as tiles. Tap one to start it.</li>
+          <li><strong>Exercises</strong>: your exercise library, with search and muscle-group filters.</li>
+          <li><strong>Progress</strong>: stats, 1RM and volume charts, and your workout history.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li><strong>Hem</strong>: ditt senaste pass med en Starta-knapp, antal pass och kort från din senaste träning.</li>
+          <li><strong>Pass</strong>: dina sparade pass som rutor. Tryck på ett för att starta det.</li>
+          <li><strong>Övningar</strong>: ditt övningsbibliotek, med sökning och muskelgruppsfilter.</li>
+          <li><strong>Framsteg</strong>: statistik, diagram över 1RM och volym, och din historik.</li>
+        </ul>
+        <div class="tip">
+          <svg class="i" aria-hidden="true"><use href="#i-person"/></svg>
+          <div data-lang="en"><strong>Profile button:</strong> the round person icon at the top of Home opens Settings, with <strong>Appearance</strong>, <strong>Language</strong>, <strong>Support</strong> and <strong>About</strong>.</div>
+          <div data-lang="sv"><strong>Profilknappen:</strong> den runda personikonen högst upp på Hem öppnar Inställningar, med <strong>Utseende</strong>, <strong>Språk</strong>, <strong>Support</strong> och <strong>Om</strong>.</div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="card" style="margin-top: 12px;">
-      <h3><span>🔢</span> <span data-lang="en">Total Sets Completed</span><span data-lang="sv">Totalt antal set genomförda</span></h3>
-      <p data-lang="en">Your all-time total number of sets across every workout ever logged.</p>
-      <p data-lang="sv">Ditt totala antal set genom alla träningspass du någonsin loggat.</p>
+  <!-- HOME -->
+  <section class="section guide-section" id="home">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Home</span><span data-lang="sv">Hem</span></span>
+        <h2><span data-lang="en">Your training at a glance</span><span data-lang="sv">Din träning i en blick</span></h2>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></span>
+          <span data-lang="en">Last workout</span><span data-lang="sv">Förra passet</span></h3>
+        <p data-lang="en">The navy card at the top shows your last workout. Tap <strong>Start</strong> to do it again. If a workout is in progress, the card says <strong>Workout in progress</strong> and the button becomes <strong>Continue</strong>.</p>
+        <p data-lang="sv">Det blå kortet högst upp visar ditt senaste pass. Tryck på <strong>Starta</strong> för att köra det igen. Om ett pass pågår står det <strong>Pågående pass</strong> på kortet och knappen heter <strong>Fortsätt</strong>.</p>
+        <p data-lang="en">Below it you see how many workouts you've done in total and this week. The search button jumps straight to Exercises with the search field ready.</p>
+        <p data-lang="sv">Under det ser du hur många pass du kört totalt och den här veckan. Sökknappen tar dig direkt till Övningar med sökfältet redo.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-swipe"/></svg></span>
+          <span data-lang="en">Cards from your last workout</span><span data-lang="sv">Kort från ditt senaste pass</span></h3>
+        <p data-lang="en">Swipe sideways through the cards from your last finished workout. The dots below show how many there are.</p>
+        <p data-lang="sv">Svep i sidled mellan korten från ditt senaste avslutade pass. Prickarna under visar hur många det finns.</p>
+        <ul class="list" data-lang="en">
+          <li>The <strong>first card</strong> shows the workout's total volume (weight × reps) compared with the previous time you did the same workout. The first time, it says so.</li>
+          <li>Then there is <strong>one card per exercise</strong>, with its estimated 1RM (or best reps for bodyweight exercises).</li>
+          <li>Tap a card to open it in <strong>Progress</strong>.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li>Det <strong>första kortet</strong> visar passets totala volym (vikt × reps) jämfört med förra gången du körde samma pass. Första gången står det ”första gången”.</li>
+          <li>Sedan kommer <strong>ett kort per övning</strong>, med uppskattat 1RM (eller bästa reps för kroppsviktsövningar).</li>
+          <li>Tryck på ett kort för att öppna det i <strong>Framsteg</strong>.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="shots">
+      <figure>
+        <img src="../images/screens/home.jpg" width="600" height="1305" loading="lazy"
+             alt="Home: the last workout card, workout counts and the volume card">
+        <figcaption><span data-lang="en">Home (shown in Swedish)</span><span data-lang="sv">Hem</span></figcaption>
+      </figure>
     </div>
   </section>
 
-  <hr class="divider" />
+  <!-- EXERCISES -->
+  <section class="section guide-section" id="exercises">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Step 1</span><span data-lang="sv">Steg 1</span></span>
+        <h2><span data-lang="en">Build your exercise library</span><span data-lang="sv">Bygg ditt övningsbibliotek</span></h2>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span>
+          <span data-lang="en">Add an exercise</span><span data-lang="sv">Lägg till en övning</span></h3>
+        <ol class="steps" data-lang="en">
+          <li>Open the <strong>Exercises</strong> tab and tap the navy <kbd>+</kbd> button.</li>
+          <li>Enter a name and a muscle group. Muscle groups you already use are <strong>suggested</strong> under the field as you type, so you don't end up with near-duplicates like “Chest” and “chest”.</li>
+          <li>Turn on <strong>Bodyweight</strong> for exercises like push-ups and pull-ups (see <a href="#logging">Logging sets</a>).</li>
+          <li>Tap <strong>Save</strong>.</li>
+        </ol>
+        <ol class="steps" data-lang="sv">
+          <li>Öppna fliken <strong>Övningar</strong> och tryck på den blå <kbd>+</kbd>-knappen.</li>
+          <li>Skriv ett namn och en muskelgrupp. Muskelgrupper du redan använder <strong>föreslås</strong> under fältet medan du skriver, så att du slipper nästan-dubbletter som ”Bröst” och ”bröst”.</li>
+          <li>Slå på <strong>Kroppsvikt</strong> för övningar som armhävningar och chins (se <a href="#logging">Logga set</a>).</li>
+          <li>Tryck på <strong>Spara</strong>.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-dots"/></svg></span>
+          <span data-lang="en">The ··· menu</span><span data-lang="sv">Menyn ···</span></h3>
+        <ul class="list" data-lang="en">
+          <li><strong>Add default exercises</strong>: import a ready-made library of common exercises, in English or Swedish. Exercises you already have are skipped.</li>
+          <li><strong>Delete all exercises</strong>: clears the library, after you confirm.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li><strong>Lägg till standardövningar</strong>: importera ett färdigt bibliotek med vanliga övningar, på svenska eller engelska. Övningar du redan har hoppas över.</li>
+          <li><strong>Ta bort alla övningar</strong>: tömmer biblioteket, efter att du bekräftat.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></span>
+          <span data-lang="en">Search and filter</span><span data-lang="sv">Sök och filtrera</span></h3>
+        <p data-lang="en">Type in the search field, or tap a muscle-group chip (<strong>All</strong>, Chest, Back, Legs, Arms, Shoulders, Core) to narrow the list. Search and filter work together. Muscle groups that don't fit a standard chip get a chip of their own.</p>
+        <p data-lang="sv">Skriv i sökfältet eller tryck på en muskelgrupp (<strong>Alla</strong>, Bröst, Rygg, Ben, Armar, Axlar, Bål) för att smalna av listan. Sökning och filter fungerar tillsammans. Muskelgrupper som inte passar en standardknapp får en egen.</p>
+        <p data-lang="en">Tap an exercise to see its progress in the Progress tab.</p>
+        <p data-lang="sv">Tryck på en övning för att se dess utveckling under Framsteg.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-pencil"/></svg></span>
+          <span data-lang="en">Edit or delete an exercise</span><span data-lang="sv">Redigera eller ta bort en övning</span></h3>
+        <p data-lang="en"><strong>Swipe left</strong> on an exercise, or <strong>press and hold</strong> it, and choose <strong>Edit</strong> or <strong>Delete</strong>. Renaming an exercise keeps all its history.</p>
+        <p data-lang="sv"><strong>Svep åt vänster</strong> på en övning, eller <strong>tryck och håll</strong> på den, och välj <strong>Redigera</strong> eller <strong>Ta bort</strong>. Om du byter namn på en övning finns all historik kvar.</p>
+        <div class="note">
+          <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+          <div data-lang="en"><strong>Note:</strong> an exercise that is part of a workout can't be deleted. Remove it from the workout first.</div>
+          <div data-lang="sv"><strong>Obs:</strong> en övning som ingår i ett pass kan inte tas bort. Ta bort den från passet först.</div>
+        </div>
+      </div>
+    </div>
+    <div class="shots">
+      <figure>
+        <img src="../images/screens/exercises.jpg" width="600" height="1305" loading="lazy"
+             alt="Exercises: the ··· and + buttons, search field, muscle-group chips and the exercise list">
+        <figcaption><span data-lang="en">Exercises with search and filters</span><span data-lang="sv">Övningar med sök och filter</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKOUTS -->
+  <section class="section guide-section" id="workouts">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Step 2</span><span data-lang="sv">Steg 2</span></span>
+        <h2><span data-lang="en">Create workouts</span><span data-lang="sv">Skapa pass</span></h2>
+        <p data-lang="en">A workout is a saved plan: a named list of exercises you do together, like “Push day” or “Full body A”.</p>
+        <p data-lang="sv">Ett pass är en sparad plan: en namngiven lista med övningar som du gör tillsammans, till exempel ”Push” eller ”Helkropp A”.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span>
+          <span data-lang="en">New workout</span><span data-lang="sv">Nytt pass</span></h3>
+        <ol class="steps" data-lang="en">
+          <li>Open the <strong>Workouts</strong> tab and tap <kbd>+</kbd>.</li>
+          <li>Give the workout a name and tap <strong>Save</strong>. The new workout opens straight in the editor.</li>
+          <li>Add exercises: search by name or muscle group and tap an exercise to include it. A checkmark shows it's in the workout.</li>
+          <li>Drag exercises to set the order. Swipe left to remove one.</li>
+        </ol>
+        <ol class="steps" data-lang="sv">
+          <li>Öppna fliken <strong>Pass</strong> och tryck på <kbd>+</kbd>.</li>
+          <li>Ge passet ett namn och tryck på <strong>Spara</strong>. Det nya passet öppnas direkt för redigering.</li>
+          <li>Lägg till övningar: sök på namn eller muskelgrupp och tryck på en övning för att ta med den. En bock visar att den ingår.</li>
+          <li>Dra övningarna för att ändra ordning. Svep åt vänster för att ta bort en.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg></span>
+          <span data-lang="en">Workout tiles</span><span data-lang="sv">Passrutor</span></h3>
+        <ul class="list" data-lang="en">
+          <li><strong>Tap a tile</strong> to start that workout. A workout without exercises opens in the editor instead.</li>
+          <li>Tap <strong>···</strong> on the tile, or <strong>press and hold</strong> it, to <strong>Edit</strong> or <strong>Delete</strong> the workout.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li><strong>Tryck på en ruta</strong> för att starta passet. Ett pass utan övningar öppnas för redigering i stället.</li>
+          <li>Tryck på <strong>···</strong> på rutan, eller <strong>tryck och håll</strong>, för att <strong>Redigera</strong> eller <strong>Ta bort</strong> passet.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="shots">
+      <figure>
+        <img src="../images/screens/workouts.jpg" width="600" height="1305" loading="lazy"
+             alt="Workouts: three workout tiles with ··· menus and the + button">
+        <figcaption><span data-lang="en">Workouts as tiles</span><span data-lang="sv">Pass som rutor</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- START -->
+  <section class="section guide-section" id="start">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Step 3</span><span data-lang="sv">Steg 3</span></span>
+        <h2><span data-lang="en">Start a workout</span><span data-lang="sv">Starta ett pass</span></h2>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></span>
+          <span data-lang="en">Two ways to start</span><span data-lang="sv">Två sätt att starta</span></h3>
+        <ul class="list" data-lang="en">
+          <li>On <strong>Home</strong>, tap <strong>Start</strong> on the navy card.</li>
+          <li>In <strong>Workouts</strong>, tap a workout tile.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li>På <strong>Hem</strong>, tryck på <strong>Starta</strong> på det blå kortet.</li>
+          <li>Under <strong>Pass</strong>, tryck på en passruta.</li>
+        </ul>
+        <p data-lang="en">Both open <strong>Start workout</strong>. Switch between your workouts with the chips at the top, check the exercises, then tap the orange <strong>Start</strong> button. The start time is recorded, so the duration is tracked for you.</p>
+        <p data-lang="sv">Båda öppnar <strong>Starta pass</strong>. Byt mellan dina pass med knapparna högst upp, kolla övningarna och tryck sedan på den orange <strong>Starta</strong>-knappen. Starttiden sparas, så passets längd räknas ut åt dig.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span>
+          <span data-lang="en">Saved as you go</span><span data-lang="sv">Sparas medan du tränar</span></h3>
+        <p data-lang="en">A workout in progress is saved as you go. You can leave the app, or even have it closed, and pick up where you left off: tap <strong>Continue</strong> on Home.</p>
+        <p data-lang="sv">Ett pågående pass sparas hela tiden. Du kan lämna appen, eller till och med stänga den, och fortsätta där du slutade: tryck på <strong>Fortsätt</strong> på Hem.</p>
+        <div class="tip">
+          <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+          <div data-lang="en">If an old workout was never finished, the app asks whether you want to <strong>Continue</strong>, <strong>Finish</strong> or <strong>Discard</strong> it.</div>
+          <div data-lang="sv">Om ett gammalt pass aldrig avslutades frågar appen om du vill <strong>Fortsätta</strong>, <strong>Avsluta</strong> eller <strong>Slänga</strong> det.</div>
+        </div>
+      </div>
+    </div>
+    <div class="shots">
+      <figure>
+        <img src="../images/screens/start-workout.jpg" width="600" height="1305" loading="lazy"
+             alt="Start workout: workout chips, the selected workout's exercises and the orange Start button">
+        <figcaption><span data-lang="en">Start workout</span><span data-lang="sv">Starta pass</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LOGGING -->
+  <section class="section guide-section" id="logging">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Step 4</span><span data-lang="sv">Steg 4</span></span>
+        <h2><span data-lang="en">Log your sets</span><span data-lang="sv">Logga dina set</span></h2>
+        <p data-lang="en">During a workout, every exercise has two buttons: <strong>Reps</strong> for normal sets and <strong>Time</strong> for timed sets. Each opens its own exercise sheet.</p>
+        <p data-lang="sv">Under ett pass har varje övning två knappar: <strong>Reps</strong> för vanliga set och <strong>Tid</strong> för tidsset. Var och en öppnar ett eget övningsblad.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg></span>
+          <span data-lang="en">Reps and weight</span><span data-lang="sv">Reps och vikt</span></h3>
+        <ol class="steps" data-lang="en">
+          <li>Tap <strong>Reps</strong> next to the exercise.</li>
+          <li>Under <strong>Last workout</strong> you see the sets from last time, so you know what to beat.</li>
+          <li>Under <strong>Log new set</strong>, enter weight (kg) and reps and tap <strong>Add</strong>. Repeat for every set.</li>
+          <li>Logged sets appear under <strong>This workout</strong>. Tap <strong>Edit</strong> to change or delete one.</li>
+          <li>Add a <strong>Note</strong> if you like (technique cues, how it felt). Last session's note is shown next time.</li>
+          <li>Tap <strong>Done</strong> to go back to the workout.</li>
+        </ol>
+        <ol class="steps" data-lang="sv">
+          <li>Tryck på <strong>Reps</strong> bredvid övningen.</li>
+          <li>Under <strong>Förra passet</strong> ser du seten från förra gången, så du vet vad du ska slå.</li>
+          <li>Under <strong>Logga nytt set</strong>, fyll i vikt (kg) och reps och tryck på <strong>Lägg till</strong>. Upprepa för varje set.</li>
+          <li>Loggade set visas under <strong>Det här passet</strong>. Tryck på <strong>Redigera</strong> för att ändra eller ta bort ett.</li>
+          <li>Skriv en <strong>Anteckning</strong> om du vill (teknik, hur det kändes). Förra passets anteckning visas nästa gång.</li>
+          <li>Tryck på <strong>Klar</strong> för att gå tillbaka till passet.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-timer"/></svg></span>
+          <span data-lang="en">Timed sets</span><span data-lang="sv">Tidsset</span></h3>
+        <p data-lang="en">For planks, hangs and other holds, tap <strong>Time</strong>. Pick a preset (15 s to 2 min) or set your own duration, then tap <strong>Start</strong>. The set is logged when the countdown ends. Last session's times are shown at the top.</p>
+        <p data-lang="sv">För plankan, häng och andra statiska övningar, tryck på <strong>Tid</strong>. Välj en förinställd tid (15 s till 2 min) eller ställ in egen tid och tryck på <strong>Starta</strong>. Setet loggas när nedräkningen är klar. Förra passets tider visas överst.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-figure"/></svg></span>
+          <span data-lang="en">Bodyweight exercises</span><span data-lang="sv">Kroppsviktsövningar</span></h3>
+        <p data-lang="en">For exercises marked <strong>Bodyweight</strong>, the weight field becomes <strong>Extra kg (optional)</strong>. Leave it empty for plain bodyweight, or enter the extra load from a belt or vest. Progress is tracked as <strong>best reps</strong> instead of 1RM.</p>
+        <p data-lang="sv">För övningar markerade som <strong>Kroppsvikt</strong> blir viktfältet <strong>Extra kg (valfritt)</strong>. Lämna det tomt för bara kroppsvikt, eller fyll i extravikten från bälte eller väst. Utvecklingen följs som <strong>bästa reps</strong> i stället för 1RM.</p>
+        <div class="tip">
+          <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+          <div data-lang="en"><strong>Tip:</strong> weight is entered in kg, and decimals work with either a comma or a period (22.5 or 22,5).</div>
+          <div data-lang="sv"><strong>Tips:</strong> vikt anges i kg, och decimaler fungerar med både komma och punkt (22,5 eller 22.5).</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <span data-lang="en">Finish the workout</span><span data-lang="sv">Avsluta passet</span></h3>
+        <ol class="steps" data-lang="en">
+          <li>Tap <strong>Finish Workout</strong> and confirm.</li>
+          <li>The summary shows start and end time, duration, every set, and totals for exercises, sets, volume and reps.</li>
+          <li>To throw a session away instead, tap <strong>Cancel Workout</strong>. You'll always be asked to confirm.</li>
+        </ol>
+        <ol class="steps" data-lang="sv">
+          <li>Tryck på <strong>Avsluta pass</strong> och bekräfta.</li>
+          <li>Sammanfattningen visar start- och sluttid, längd, alla set och totalt antal övningar, set, volym och reps.</li>
+          <li>Vill du slänga passet i stället, tryck på <strong>Avbryt pass</strong>. Du får alltid bekräfta först.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="shots">
+      <figure>
+        <img src="../images/screens/active-workout.jpg" width="600" height="1305" loading="lazy"
+             alt="Workout in progress: each exercise has a Reps and a Time button">
+        <figcaption><span data-lang="en">Workout in progress</span><span data-lang="sv">Pågående pass</span></figcaption>
+      </figure>
+      <figure>
+        <img src="../images/screens/log-sets.jpg" width="600" height="1305" loading="lazy"
+             alt="The exercise sheet: last workout's sets, this workout's sets, the Log new set row and a note field">
+        <figcaption><span data-lang="en">The exercise sheet</span><span data-lang="sv">Övningsbladet</span></figcaption>
+      </figure>
+      <figure>
+        <img src="../images/screens/summary.jpg" width="600" height="1305" loading="lazy"
+             alt="Workout summary: times, sets and totals">
+        <figcaption><span data-lang="en">Workout summary</span><span data-lang="sv">Sammanfattning</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section class="section guide-section" id="progress">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Step 5</span><span data-lang="sv">Steg 5</span></span>
+        <h2><span data-lang="en">Follow your progress</span><span data-lang="sv">Följ dina framsteg</span></h2>
+        <p data-lang="en">The <strong>Progress</strong> tab has a switch at the top: <strong>Stats</strong> and <strong>History</strong>.</p>
+        <p data-lang="sv">Fliken <strong>Framsteg</strong> har en växel högst upp: <strong>Statistik</strong> och <strong>Historik</strong>.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+          <span data-lang="en">Stats tiles</span><span data-lang="sv">Statistikrutor</span></h3>
+        <div class="stat-grid">
+          <div class="stat navy"><b>96</b><span data-lang="en">workouts, last 365 days</span><span data-lang="sv">pass, senaste 365 dagarna</span></div>
+          <div class="stat"><b>1 412</b><span data-lang="en">sets total</span><span data-lang="sv">set totalt</span></div>
+          <div class="stat warm"><b>3</b><span data-lang="en">workouts, last 7 days</span><span data-lang="sv">pass, senaste 7 dagarna</span></div>
+          <div class="stat"><b>11</b><span data-lang="en">workouts, last 30 days</span><span data-lang="sv">pass, senaste 30 dagarna</span></div>
+        </div>
+        <p style="margin-top:10px;font-size:.85rem" data-lang="en">Example values. Your own numbers fill in as you train.</p>
+        <p style="margin-top:10px;font-size:.85rem" data-lang="sv">Exempelvärden. Dina egna siffror fylls i när du tränar.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-trend"/></svg></span>
+          <span data-lang="en">1RM chart</span><span data-lang="sv">1RM-diagram</span></h3>
+        <p data-lang="en">Pick an exercise in the menu on the card to see your <strong>estimated one-rep max</strong> over time, calculated from your sets with the Epley formula. The card shows your <strong>latest</strong> value and your <strong>all-time best</strong>, and both are marked in the chart.</p>
+        <p data-lang="sv">Välj en övning i menyn på kortet för att se ditt <strong>uppskattade 1RM</strong> över tid, beräknat från dina set med Epleys formel. Kortet visar ditt <strong>senaste</strong> värde och ditt <strong>bästa någonsin</strong>, och båda är markerade i diagrammet.</p>
+        <p data-lang="en">For bodyweight exercises the card shows <strong>Best reps</strong> instead.</p>
+        <p data-lang="sv">För kroppsviktsövningar visar kortet <strong>Bästa reps</strong> i stället.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg></span>
+          <span data-lang="en">Volume</span><span data-lang="sv">Volym</span></h3>
+        <p data-lang="en">The <strong>Volume · weight × reps</strong> card shows the total volume of a workout session by session. Pick a workout in the menu to see the latest volume and the change <strong>vs. last time</strong>.</p>
+        <p data-lang="sv">Kortet <strong>Volym · vikt × reps</strong> visar ett pass totala volym, gång för gång. Välj ett pass i menyn för att se senaste volym och skillnaden <strong>mot förra gången</strong>.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg></span>
+          <span data-lang="en">History</span><span data-lang="sv">Historik</span></h3>
+        <ul class="list" data-lang="en">
+          <li>All finished workouts, <strong>grouped by month</strong>, newest first, with date and number of sets.</li>
+          <li>Tap a workout to see every exercise, set and note.</li>
+          <li>Swipe left on a workout to delete it, or use <strong>Delete all workouts</strong> at the bottom. Both ask you to confirm.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li>Alla avslutade pass, <strong>grupperade per månad</strong>, nyast först, med datum och antal set.</li>
+          <li>Tryck på ett pass för att se alla övningar, set och anteckningar.</li>
+          <li>Svep åt vänster på ett pass för att ta bort det, eller använd <strong>Ta bort alla pass</strong> längst ner. Båda kräver att du bekräftar.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="shots">
+      <figure>
+        <img src="../images/screens/progress-stats.jpg" width="600" height="1305" loading="lazy"
+             alt="Progress, Stats: four stat tiles and a progress chart">
+        <figcaption><span data-lang="en">Progress → Stats</span><span data-lang="sv">Framsteg → Statistik</span></figcaption>
+      </figure>
+      <figure>
+        <img src="../images/screens/progress-history.jpg" width="600" height="1305" loading="lazy"
+             alt="Progress, History: workouts grouped under a month heading">
+        <figcaption><span data-lang="en">Progress → History</span><span data-lang="sv">Framsteg → Historik</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="section guide-section no-shot" id="settings">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Settings</span><span data-lang="sv">Inställningar</span></span>
+        <h2><span data-lang="en">Appearance and language</span><span data-lang="sv">Utseende och språk</span></h2>
+        <p data-lang="en">Tap the profile button at the top of Home to open Settings.</p>
+        <p data-lang="sv">Tryck på profilknappen högst upp på Hem för att öppna Inställningar.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-contrast"/></svg></span>
+          <span data-lang="en">Dark mode</span><span data-lang="sv">Mörkt läge</span></h3>
+        <p data-lang="en">Under <strong>Appearance</strong>, choose <strong>System</strong> (follows your iPhone), <strong>Light</strong> or <strong>Dark</strong>.</p>
+        <p data-lang="sv">Under <strong>Utseende</strong>, välj <strong>System</strong> (följer din iPhone), <strong>Ljust</strong> eller <strong>Mörkt</strong>.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg></span>
+          <span data-lang="en">App language</span><span data-lang="sv">Appens språk</span></h3>
+        <p data-lang="en">Bear Strength is in English and Swedish and follows your iPhone's language. To use another language just for Bear Strength, tap <strong>Language</strong>: it opens the app's page in the iPhone Settings app, where you can choose.</p>
+        <p data-lang="sv">Bear Strength finns på svenska och engelska och följer din iPhones språk. Vill du ha ett annat språk bara i Bear Strength, tryck på <strong>Språk</strong>: då öppnas appens sida i iPhonens Inställningar, där du kan välja.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-question"/></svg></span>
+          <span data-lang="en">Support and About</span><span data-lang="sv">Support och Om</span></h3>
+        <p data-lang="en"><strong>Support</strong> links to this site and holds CSV export and import. <strong>About</strong> shows the app version.</p>
+        <p data-lang="sv"><strong>Support</strong> länkar till den här sidan och har export och import av CSV. <strong>Om</strong> visar appens version.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ICLOUD -->
+  <section class="section guide-section no-shot" id="icloud">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Sync</span><span data-lang="sv">Synk</span></span>
+        <h2><span data-lang="en">iCloud sync</span><span data-lang="sv">iCloud-synk</span></h2>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span>
+          <span data-lang="en">Your data, in your iCloud</span><span data-lang="sv">Din data, i din iCloud</span></h3>
+        <p data-lang="en">Exercises, workouts and history are saved on your iPhone and synced through <strong>your own private iCloud account</strong>. There is nothing to set up and no account to create. If you get a new iPhone and sign in with the same Apple Account, your data comes back.</p>
+        <p data-lang="sv">Övningar, pass och historik sparas på din iPhone och synkas via <strong>ditt eget privata iCloud-konto</strong>. Det finns inget att ställa in och inget konto att skapa. Byter du iPhone och loggar in med samma Apple-konto kommer din data tillbaka.</p>
+        <ul class="list" data-lang="en">
+          <li>Sync needs you to be signed in to iCloud, with iCloud turned on for Bear Strength (Settings → your name → iCloud).</li>
+          <li>Without iCloud, everything still works and is saved on the device only.</li>
+          <li>Sync can take a moment, especially the first time on a new device.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li>För synk behöver du vara inloggad i iCloud, med iCloud påslaget för Bear Strength (Inställningar → ditt namn → iCloud).</li>
+          <li>Utan iCloud fungerar allt ändå, och sparas bara på enheten.</li>
+          <li>Synken kan ta en stund, särskilt första gången på en ny enhet.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPORT -->
+  <section class="section guide-section no-shot" id="export">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Your data</span><span data-lang="sv">Din data</span></span>
+        <h2><span data-lang="en">CSV export and import</span><span data-lang="sv">Export och import av CSV</span></h2>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-upload"/></svg></span>
+          <span data-lang="en">Export</span><span data-lang="sv">Exportera</span></h3>
+        <p data-lang="en">Open Settings (profile button) → <strong>Support</strong> → <strong>Export data (CSV)</strong>. All workouts, sets and exercises are saved to a CSV file you can open in Numbers or Excel, or keep as a backup.</p>
+        <p data-lang="sv">Öppna Inställningar (profilknappen) → <strong>Support</strong> → <strong>Exportera data (CSV)</strong>. Alla pass, set och övningar sparas i en CSV-fil som du kan öppna i Numbers eller Excel, eller spara som backup.</p>
+      </div>
+      <div class="card">
+        <h3><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span>
+          <span data-lang="en">Import</span><span data-lang="sv">Importera</span></h3>
+        <p data-lang="en">On the same screen, tap <strong>Import data (CSV)</strong> and pick a file you exported before. Workouts that already exist are skipped, so importing the same file twice won't create duplicates.</p>
+        <p data-lang="sv">På samma skärm, tryck på <strong>Importera data (CSV)</strong> och välj en fil du exporterat tidigare. Pass som redan finns hoppas över, så samma fil två gånger ger inga dubbletter.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- TIPS -->
-  <section class="section" id="tips">
-    <div class="section-header">
-      <span class="icon">💡</span>
-      <h2 data-lang="en">Pro Tips</h2>
-      <h2 data-lang="sv">Pro-tips</h2>
-    </div>
-
-    <div class="card">
-      <h3><span>🚀</span> <span data-lang="en">Getting Started Fast</span><span data-lang="sv">Kom igång snabbt</span></h3>
-      <ul>
-        <li data-lang="en">Import the default exercise library (English or Swedish) to skip manual entry</li>
-        <li data-lang="en">Create at least one workout before starting a session</li>
-        <li data-lang="en">You can add more exercises to a workout at any time — even between sessions</li>
-        <li data-lang="sv">Importera standardövningsbiblioteket (engelska eller svenska) för att hoppa över manuell inmatning</li>
-        <li data-lang="sv">Skapa minst ett träningspass innan du startar en session</li>
-        <li data-lang="sv">Du kan lägga till fler övningar i ett träningspass när som helst — även mellan sessioner</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3><span>⚖️</span> <span data-lang="en">Weight Input</span><span data-lang="sv">Viktinmatning</span></h3>
-      <ul>
-        <li data-lang="en">Weight is entered in <strong>kg</strong></li>
-        <li data-lang="en">Decimal values are supported — use either a comma or a period (e.g., 22.5 or 22,5)</li>
-        <li data-lang="sv">Vikt anges i <strong>kg</strong></li>
-        <li data-lang="sv">Decimalvärden stöds — använd antingen komma eller punkt (t.ex. 22,5 eller 22.5)</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3><span>🔒</span> <span data-lang="en">Data Safety</span><span data-lang="sv">Datasäkerhet</span></h3>
-      <ul>
-        <li data-lang="en">Exercises that are part of a workout cannot be deleted until removed from it first</li>
-        <li data-lang="en">Cancelling a workout discards all data from that session — a confirmation prompt will always appear first</li>
-        <li data-lang="en">Deleting history or exercises requires a confirmation step</li>
-        <li data-lang="sv">Övningar som är en del av ett träningspass kan inte tas bort förrän de tagits bort därifrån</li>
-        <li data-lang="sv">Att avbryta ett träningspass raderar all data från det passet — en bekräftelseprompt visas alltid först</li>
-        <li data-lang="sv">Att ta bort historik eller övningar kräver ett bekräftelsesteg</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3><span>🌍</span> <span data-lang="en">Language Support</span><span data-lang="sv">Språkstöd</span></h3>
-      <ul>
-        <li data-lang="en">Default exercises are available in both <strong>English</strong> and <strong>Swedish</strong></li>
-        <li data-lang="en">You can import both sets — duplicates are filtered out automatically</li>
-        <li data-lang="sv">Standardövningar finns på både <strong>engelska</strong> och <strong>svenska</strong></li>
-        <li data-lang="sv">Du kan importera båda uppsättningarna — dubbletter filtreras bort automatiskt</li>
-      </ul>
+  <section class="section guide-section no-shot" id="tips">
+    <div>
+      <div class="section-head">
+        <span class="label"><span data-lang="en">Tips</span><span data-lang="sv">Tips</span></span>
+        <h2><span data-lang="en">Get started fast</span><span data-lang="sv">Kom igång snabbt</span></h2>
+      </div>
+      <div class="card">
+        <ul class="list" data-lang="en">
+          <li>Use <strong>··· → Add default exercises</strong> in Exercises to skip typing in your library.</li>
+          <li>Create at least one workout before your first session. You can add exercises to it at any time.</li>
+          <li>Mark exercises like push-ups and pull-ups as <strong>Bodyweight</strong> to get best-reps tracking.</li>
+          <li>Export a CSV now and then if you want your own backup.</li>
+          <li>Deleting exercises, workouts or history always asks you to confirm first.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li>Använd <strong>··· → Lägg till standardövningar</strong> under Övningar så slipper du skriva in ditt bibliotek.</li>
+          <li>Skapa minst ett pass före din första träning. Du kan lägga till övningar när som helst.</li>
+          <li>Markera övningar som armhävningar och chins som <strong>Kroppsvikt</strong> för att följa bästa reps.</li>
+          <li>Exportera en CSV ibland om du vill ha en egen backup.</li>
+          <li>Att ta bort övningar, pass eller historik kräver alltid att du bekräftar först.</li>
+        </ul>
+      </div>
+      <div class="card contact-card">
+        <div>
+          <h3 style="margin-bottom:6px"><span data-lang="en">Still stuck?</span><span data-lang="sv">Fortfarande fast?</span></h3>
+          <p data-lang="en">Send an email and I'll help you out.</p>
+          <p data-lang="sv">Skicka ett mejl så hjälper jag dig.</p>
+        </div>
+        <a class="btn btn-navy" href="mailto:bjorn.sterling@gmail.com">
+          <svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>
+          <span data-lang="en">Contact support</span><span data-lang="sv">Kontakta support</span>
+        </a>
+      </div>
     </div>
   </section>
 
 </main>
-
-<footer>
-  <p>BearStrength &mdash; Built by Björn Sterling</p>
-</footer>
-
-<script>
-  function setLang(lang) {
-    document.body.className = 'lang-' + lang;
-    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    document.getElementById('btn-sv').classList.toggle('active', lang === 'sv');
-    document.documentElement.lang = lang;
-    localStorage.setItem('bs-lang', lang);
-  }
-
-  // Restore saved preference
-  const saved = localStorage.getItem('bs-lang');
-  if (saved === 'sv') setLang('sv');
-</script>
 
 </body>
 </html>

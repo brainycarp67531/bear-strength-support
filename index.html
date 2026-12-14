@@ -3,125 +3,285 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BearStrength — Support</title>
+  <title>Bear Strength: simple strength training log for iPhone</title>
+  <meta name="description" content="Bear Strength is a simple strength training log for iPhone. Build workouts, log sets, follow your estimated 1RM and compare volume with last time. Dark mode, iCloud sync, Swedish and English.">
+  <meta name="theme-color" content="#F2F3F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B0F19" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6759566683">
+  <link rel="icon" type="image/png" href="images/AppIcon.png">
+  <link rel="apple-touch-icon" href="images/AppIcon.png">
+  <link rel="canonical" href="https://brainycarp67531.github.io/bear-strength-support/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bear Strength">
+  <meta property="og:title" content="Bear Strength: simple strength training log for iPhone">
+  <meta property="og:description" content="Build workouts, log sets, follow your estimated 1RM and compare volume with last time.">
+  <meta property="og:url" content="https://brainycarp67531.github.io/bear-strength-support/">
+  <meta property="og:image" content="https://brainycarp67531.github.io/bear-strength-support/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bear Strength app icon next to the app's Home screen">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="fonts/Manrope-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/Manrope-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="lang-en">
+<script src="js/site.js" data-root="./" data-page="home"></script>
 
-<header>
-  <img src="images/AppIcon.png" alt="BearStrength" class="bear">
-  <h1>Bear<span>Strength</span></h1>
-  <p data-lang="en">Support &amp; Resources</p>
-  <p data-lang="sv">Support &amp; Resurser</p>
-</header>
+<main id="main" class="container">
 
-<nav>
-  <a href="#resources"><span data-lang="en">Resources</span><span data-lang="sv">Resurser</span></a>
-  <a href="#contact"><span data-lang="en">Contact</span><span data-lang="sv">Kontakt</span></a>
-  <div class="lang-toggle">
-    <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
-    <button class="lang-btn" id="btn-sv" onclick="setLang('sv')">SV</button>
-  </div>
-</nav>
-
-<main>
-
-  <!-- RESOURCES -->
-  <section class="section" id="resources">
-    <div class="section-header">
-      <span class="icon">📚</span>
-      <h2 data-lang="en">Resources</h2>
-      <h2 data-lang="sv">Resurser</h2>
+  <!-- INTRO -->
+  <section class="section hero" aria-labelledby="intro-title">
+    <div class="hero-card">
+      <img class="app-icon" src="images/AppIcon.png" alt="" width="72" height="72">
+      <span class="label">
+        <span data-lang="en">Strength training log for iPhone</span>
+        <span data-lang="sv">Träningslogg för iPhone</span>
+      </span>
+      <h1 id="intro-title">
+        <span data-lang="en">Lift, log, get&nbsp;stronger.</span>
+        <span data-lang="sv">Lyft, logga, bli&nbsp;starkare.</span>
+      </h1>
+      <p data-lang="en">Bear Strength is a simple, no-nonsense training log. Build your workouts, log every set in a few taps and watch your estimated 1RM and volume grow over time.</p>
+      <p data-lang="sv">Bear Strength är en enkel och rak träningslogg. Bygg dina pass, logga varje set med några tryck och se hur ditt uppskattade 1RM och din volym växer över tid.</p>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="https://apps.apple.com/app/id6759566683">
+          <svg class="i" aria-hidden="true"><use href="#i-download"/></svg>
+          <span data-lang="en">Download on the App Store</span>
+          <span data-lang="sv">Hämta på App Store</span>
+        </a>
+        <a class="btn btn-ghost" href="pages/instruction.html">
+          <svg class="i" aria-hidden="true"><use href="#i-book"/></svg>
+          <span data-lang="en">How it works</span>
+          <span data-lang="sv">Så funkar det</span>
+        </a>
+      </div>
+      <p class="hero-meta">
+        <span data-lang="en">No account needed · Synced with your own iCloud</span>
+        <span data-lang="sv">Inget konto behövs · Synkas med din egen iCloud</span>
+      </p>
     </div>
-
-    <a class="link-card" href="https://apps.apple.com/app/id6759566683">
-      <div class="link-card-body">
-        <div class="link-card-icon">📱</div>
-        <div>
-          <h3><span data-lang="en">Download BearStrength</span><span data-lang="sv">Ladda ner BearStrength</span></h3>
-          <p data-lang="en">Get the BearStrength app on the App Store to start tracking your strength training.</p>
-          <p data-lang="sv">Hämta BearStrength-appen på App Store för att börja spåra din styrketräning.</p>
-        </div>
-      </div>
-      <div class="link-card-arrow">›</div>
-    </a>
-
-    <a class="link-card" href="pages/instruction.html">
-      <div class="link-card-body">
-        <div class="link-card-icon">📖</div>
-        <div>
-          <h3><span data-lang="en">How to Use BearStrength</span><span data-lang="sv">Hur man använder BearStrength</span></h3>
-          <p data-lang="en">Step-by-step guide to exercises, templates, logging workouts, history &amp; stats.</p>
-          <p data-lang="sv">Steg-för-steg-guide till övningar, mallar, loggning av träningspass, historik och statistik.</p>
-        </div>
-      </div>
-      <div class="link-card-arrow">›</div>
-    </a>
-
-    <a class="link-card" href="pages/TermsAndCondition.html">
-      <div class="link-card-body">
-        <div class="link-card-icon">📄</div>
-        <div>
-          <h3><span data-lang="en">Terms &amp; Conditions</span><span data-lang="sv">Användarvillkor</span></h3>
-          <p data-lang="en">The terms governing your use of the BearStrength app.</p>
-          <p data-lang="sv">Villkoren som gäller för din användning av BearStrength-appen.</p>
-        </div>
-      </div>
-      <div class="link-card-arrow">›</div>
-    </a>
-
-    <a class="link-card" href="pages/privacy.html">
-      <div class="link-card-body">
-        <div class="link-card-icon">🔒</div>
-        <div>
-          <h3><span data-lang="en">Privacy Policy</span><span data-lang="sv">Integritetspolicy</span></h3>
-          <p data-lang="en">How BearStrength handles and protects your data.</p>
-          <p data-lang="sv">Hur BearStrength hanterar och skyddar din data.</p>
-        </div>
-      </div>
-      <div class="link-card-arrow">›</div>
-    </a>
+    <div class="hero-shot">
+      <img class="phone" src="images/screens/home.jpg" width="600" height="1305"
+           alt="The Home screen in Bear Strength, with the last workout, workout counts and volume">
+    </div>
   </section>
 
-  <hr class="divider" />
-
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <div class="section-header">
-      <span class="icon">✉️</span>
-      <h2 data-lang="en">Contact &amp; Support</h2>
-      <h2 data-lang="sv">Kontakt &amp; Support</h2>
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="section-head">
+      <span class="label"><span data-lang="en">Features</span><span data-lang="sv">Funktioner</span></span>
+      <h2 id="features-title">
+        <span data-lang="en">Everything you need, nothing you don't</span>
+        <span data-lang="sv">Allt du behöver, inget du inte behöver</span>
+      </h2>
     </div>
 
-    <div class="card">
-      <h3><span>💬</span> <span data-lang="en">Get in Touch</span><span data-lang="sv">Kontakta oss</span></h3>
-      <p data-lang="en">Have a question, found a bug, or want to share feedback? Reach out by email and we'll get back to you as soon as possible.</p>
-      <p data-lang="sv">Har du en fråga, hittat en bugg eller vill dela feedback? Kontakta oss via e-post så återkommer vi så snart som möjligt.</p>
-      <p style="margin-top: 12px;">
-        <a href="mailto:bjorn.sterling@gmail.com">bjorn.sterling@gmail.com</a>
-      </p>
+    <div class="bento">
+
+      <article class="tile span-2">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg></span>
+        <h3><span data-lang="en">Workouts</span><span data-lang="sv">Pass</span></h3>
+        <p data-lang="en">Save your routines as workouts, like “Push day” or “Full body A”. They sit in a grid of tiles: tap one to start it.</p>
+        <p data-lang="sv">Spara dina rutiner som pass, till exempel ”Push” eller ”Helkropp A”. De ligger i ett rutnät av rutor: tryck på ett för att starta det.</p>
+      </article>
+
+      <article class="tile">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg></span>
+        <h3><span data-lang="en">Set logging</span><span data-lang="sv">Logga set</span></h3>
+        <p data-lang="en">Reps and weight, or timed sets with a countdown. Last session's sets are right there to beat.</p>
+        <p data-lang="sv">Reps och vikt, eller tidsset med nedräkning. Förra passets set syns direkt, så du vet vad du ska slå.</p>
+      </article>
+
+      <article class="tile warm span-row-2 has-shot">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-trend"/></svg></span>
+        <h3><span data-lang="en">1RM and progress</span><span data-lang="sv">1RM och framsteg</span></h3>
+        <p data-lang="en">A chart of your estimated one-rep max per exercise, with your latest and all-time best.</p>
+        <p data-lang="sv">Ett diagram över ditt uppskattade 1RM per övning, med senaste och bästa någonsin.</p>
+        <img class="shot" src="images/screens/progress-stats.jpg" width="600" height="1305" loading="lazy"
+             alt="The Progress screen with workout counts and a progress chart">
+      </article>
+
+      <article class="tile green">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-figure"/></svg></span>
+        <h3><span data-lang="en">Bodyweight exercises</span><span data-lang="sv">Kroppsviktsövningar</span></h3>
+        <p data-lang="en">Push-ups and pull-ups track best reps instead of 1RM. Add extra weight when you're ready.</p>
+        <p data-lang="sv">Armhävningar och chins följs med bästa reps i stället för 1RM. Lägg på extra vikt när du är redo.</p>
+      </article>
+
+      <article class="tile span-2">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg></span>
+        <h3><span data-lang="en">Volume vs. last time</span><span data-lang="sv">Volym mot förra gången</span></h3>
+        <p data-lang="en">Total volume (weight × reps) for every workout, compared with the previous session of the same workout.</p>
+        <p data-lang="sv">Total volym (vikt × reps) för varje pass, jämfört med förra gången du körde samma pass.</p>
+        <div class="mini-bars" aria-hidden="true">
+          <span style="height:48%"></span><span style="height:60%"></span><span style="height:55%"></span>
+          <span style="height:72%"></span><span style="height:80%"></span><span style="height:100%"></span>
+        </div>
+      </article>
+
+      <article class="tile navy">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-moon"/></svg></span>
+        <h3><span data-lang="en">Dark mode</span><span data-lang="sv">Mörkt läge</span></h3>
+        <p data-lang="en">Follows your iPhone, or pick Light or Dark yourself.</p>
+        <p data-lang="sv">Följer din iPhone, eller välj Ljust eller Mörkt själv.</p>
+      </article>
+
+      <article class="tile purple">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span>
+        <h3><span data-lang="en">iCloud sync</span><span data-lang="sv">iCloud-synk</span></h3>
+        <p data-lang="en">Your data syncs through your own private iCloud. No account, no sign-up.</p>
+        <p data-lang="sv">Din data synkas via din egen privata iCloud. Inget konto, ingen registrering.</p>
+      </article>
+
+      <article class="tile">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg></span>
+        <h3><span data-lang="en">Swedish and English</span><span data-lang="sv">Svenska och engelska</span></h3>
+        <p data-lang="en">The app follows your iPhone's language. Default exercises come in both.</p>
+        <p data-lang="sv">Appen följer din iPhones språk. Standardövningarna finns på båda språken.</p>
+      </article>
+
+      <article class="tile">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-upload"/></svg></span>
+        <h3><span data-lang="en">Export and import</span><span data-lang="sv">Export och import</span></h3>
+        <p data-lang="en">Export everything to a CSV file for Numbers or Excel, and import it again.</p>
+        <p data-lang="sv">Exportera allt till en CSV-fil för Numbers eller Excel, och importera den igen.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- WHAT'S NEW -->
+  <section class="section" id="whats-new" aria-labelledby="new-title">
+    <div class="section-head">
+      <span class="label"><span data-lang="en">Release notes</span><span data-lang="sv">Versionsnyheter</span></span>
+      <h2 id="new-title"><span data-lang="en">What's new</span><span data-lang="sv">Nyheter</span></h2>
+    </div>
+
+    <div class="release-grid">
+      <article class="release">
+        <header>
+          <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+          <div>
+            <div class="version">2.1</div>
+            <span class="label"><span data-lang="en">Latest version</span><span data-lang="sv">Senaste versionen</span></span>
+          </div>
+        </header>
+        <ul class="list" data-lang="en">
+          <li><strong>Dark mode.</strong> Choose System, Light or Dark under Appearance.</li>
+          <li><strong>Swedish.</strong> The whole app is now available in Swedish and follows your iPhone's language.</li>
+          <li><strong>Bodyweight exercises.</strong> Track best reps instead of 1RM, and log extra weight.</li>
+          <li><strong>Volume comparison.</strong> See each workout's volume compared with the previous session of the same workout.</li>
+          <li><strong>Swipeable Home cards</strong> from your last workout: volume plus one card per exercise.</li>
+          <li><strong>Workouts in progress are kept</strong> even if the app is closed, so you can continue where you left off.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li><strong>Mörkt läge.</strong> Välj System, Ljust eller Mörkt under Utseende.</li>
+          <li><strong>Svenska.</strong> Hela appen finns nu på svenska och följer din iPhones språk.</li>
+          <li><strong>Kroppsviktsövningar.</strong> Följ bästa reps i stället för 1RM, och logga extra vikt.</li>
+          <li><strong>Volymjämförelse.</strong> Se varje pass volym jämfört med förra gången du körde samma pass.</li>
+          <li><strong>Kort att svepa på Hem</strong> från ditt senaste pass: volym plus ett kort per övning.</li>
+          <li><strong>Pågående pass sparas</strong> även om appen stängs, så du kan fortsätta där du slutade.</li>
+        </ul>
+      </article>
+
+      <article class="release">
+        <header>
+          <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg></span>
+          <div>
+            <div class="version">2.0</div>
+            <span class="label"><span data-lang="en">New design</span><span data-lang="sv">Ny design</span></span>
+          </div>
+        </header>
+        <ul class="list" data-lang="en">
+          <li><strong>A fresh look</strong> with cards and tiles, and four tabs: Home, Workouts, Exercises and Progress.</li>
+          <li><strong>Home</strong> shows your last workout with a Start button, plus your workout counts.</li>
+          <li><strong>Workouts</strong> are tiles in a grid. Tap to start; use ··· or a long press to edit or delete.</li>
+          <li><strong>Exercises</strong> get search, muscle-group filters, editing, and muscle-group suggestions.</li>
+          <li><strong>Progress</strong> combines stats, an estimated 1RM chart and your history grouped by month.</li>
+        </ul>
+        <ul class="list" data-lang="sv">
+          <li><strong>Ny design</strong> med kort och rutor, och fyra flikar: Hem, Pass, Övningar och Framsteg.</li>
+          <li><strong>Hem</strong> visar ditt senaste pass med en Starta-knapp, plus hur många pass du kört.</li>
+          <li><strong>Pass</strong> visas som rutor i ett rutnät. Tryck för att starta; använd ··· eller tryck länge för att redigera eller ta bort.</li>
+          <li><strong>Övningar</strong> får sökning, muskelgruppsfilter, redigering och förslag på muskelgrupper.</li>
+          <li><strong>Framsteg</strong> samlar statistik, ett diagram över uppskattat 1RM och din historik per månad.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section class="section" id="resources" aria-labelledby="resources-title">
+    <div class="section-head">
+      <span class="label"><span data-lang="en">Help and documents</span><span data-lang="sv">Hjälp och dokument</span></span>
+      <h2 id="resources-title"><span data-lang="en">Resources</span><span data-lang="sv">Resurser</span></h2>
+    </div>
+
+    <div class="rows two">
+      <a class="row" href="pages/instruction.html">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span>
+        <div class="text">
+          <h3><span data-lang="en">How to use Bear Strength</span><span data-lang="sv">Så använder du Bear Strength</span></h3>
+          <p data-lang="en">Step-by-step guide to exercises, workouts, logging and progress.</p>
+          <p data-lang="sv">Steg-för-steg-guide till övningar, pass, loggning och framsteg.</p>
+        </div>
+        <svg class="i chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </a>
+
+      <a class="row" href="https://apps.apple.com/app/id6759566683">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>
+        <div class="text">
+          <h3><span data-lang="en">Download Bear Strength</span><span data-lang="sv">Ladda ner Bear Strength</span></h3>
+          <p data-lang="en">Get the app on the App Store.</p>
+          <p data-lang="sv">Hämta appen på App Store.</p>
+        </div>
+        <svg class="i chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </a>
+
+      <a class="row" href="pages/privacy.html">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span>
+        <div class="text">
+          <h3><span data-lang="en">Privacy Policy</span><span data-lang="sv">Integritetspolicy</span></h3>
+          <p data-lang="en">How Bear Strength handles your data, including iCloud sync.</p>
+          <p data-lang="sv">Hur Bear Strength hanterar din data, inklusive iCloud-synk.</p>
+        </div>
+        <svg class="i chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </a>
+
+      <a class="row" href="pages/TermsAndCondition.html">
+        <span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-doc"/></svg></span>
+        <div class="text">
+          <h3><span data-lang="en">Terms and Conditions</span><span data-lang="sv">Användarvillkor</span></h3>
+          <p data-lang="en">The terms for using the Bear Strength app.</p>
+          <p data-lang="sv">Villkoren för att använda Bear Strength-appen.</p>
+        </div>
+        <svg class="i chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="card contact-card">
+      <div>
+        <span class="label"><span data-lang="en">Contact and support</span><span data-lang="sv">Kontakt och support</span></span>
+        <h2 id="contact-title" style="margin:6px 0 8px">
+          <span data-lang="en">Get in touch</span><span data-lang="sv">Hör av dig</span>
+        </h2>
+        <p data-lang="en">Have a question, found a bug or want to share feedback? Send an email and I'll get back to you as soon as I can.</p>
+        <p data-lang="sv">Har du en fråga, hittat en bugg eller vill ge feedback? Skicka ett mejl så återkommer jag så snart jag kan.</p>
+      </div>
+      <a class="btn btn-navy" href="mailto:bjorn.sterling@gmail.com">
+        <svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>
+        bjorn.sterling@gmail.com
+      </a>
     </div>
   </section>
 
 </main>
-
-<footer>
-  <p>BearStrength &mdash; Built by Björn Sterling</p>
-</footer>
-
-<script>
-  function setLang(lang) {
-    document.body.className = 'lang-' + lang;
-    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    document.getElementById('btn-sv').classList.toggle('active', lang === 'sv');
-    document.documentElement.lang = lang;
-    localStorage.setItem('bs-lang', lang);
-  }
-
-  // Restore saved preference
-  const saved = localStorage.getItem('bs-lang');
-  if (saved === 'sv') setLang('sv');
-</script>
 
 </body>
 </html>
